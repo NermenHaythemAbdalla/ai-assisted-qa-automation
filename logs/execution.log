@@ -1,0 +1,45 @@
+2026-12-23 14:27:15 [INFO ] BaseTest - ========== Starting Test Execution ==========
+2026-12-23 14:27:17 [INFO ] BaseTest - Navigating to ParaBank URL: https://parabank.parasoft.com/parabank/index.htm
+2026-12-23 14:27:19 [INFO ] LoginPage - Logging in with username: qa_demo_user1
+2026-12-23 14:27:20 [INFO ] LoginPage - Login successful. Accounts Overview page is displayed.
+2026-12-23 14:27:20 [INFO ] TransferPage - Opening Transfer Funds page...
+2026-12-23 14:27:21 [INFO ] TransferPage - Transfer Funds page loaded. From Account: 24888, To Account: 24888
+2026-12-23 14:27:21 [INFO ] TransferPage - Entering transfer amount: -100
+2026-12-23 14:27:21 [INFO ] TransferPage - Clicking Transfer button.
+2026-12-23 14:27:22 [INFO ] TransferPage - UI displayed status: 'Transfer Complete!' | Details: '-$100.00 has been transferred from account #24888 to account #24888.'
+2026-12-23 14:27:22 [ERROR] BaseTest - TEST FAILED: verifyNegativeMoneyTransferIsRejected
+2026-12-23 14:27:22 [ERROR] BaseTest - Failure Details & Stack Trace:
+java.lang.AssertionError: System should reject negative transfer amounts instead of completing the transfer expected [Error!] but found [Transfer Complete!]
+	at org.testng.Assert.fail(Assert.java:111) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.Assert.failNotEquals(Assert.java:1578) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.Assert.assertEquals(Assert.java:132) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.Assert.assertEquals(Assert.java:656) ~[testng-7.10.2.jar:7.10.2]
+	at tests.MoneyTransferTest.verifyNegativeMoneyTransferIsRejected(MoneyTransferTest.java:21) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) [testng-7.10.2.jar:7.10.2]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:739) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestRunner.run(TestRunner.java:614) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.10.2.jar:7.10.2]
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67) [testng-rt.jar:?]
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109) [testng-rt.jar:?]
+2026-12-23 14:27:22 [INFO ] BaseTest - Closing browser...
+2026-12-23 14:27:22 [INFO ] BaseTest - ========== Test Execution Finished ==========
